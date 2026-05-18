@@ -194,7 +194,8 @@ instead of claiming certainty.
 # License
 
 MIT License
-
+***Disclaimer***
+For educational and authorized security testing only.
 Use responsibly.
 
 ---
